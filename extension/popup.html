@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { width: 360px; font: 13px/1.5 system-ui, sans-serif; background: #1a1a2e; color: #eee; padding: 12px; }
+    h2 { font-size: 16px; color: #00ff88; margin-bottom: 8px; }
+    #count { color: #aaa; font-size: 12px; margin-bottom: 12px; }
+    #list { max-height: 400px; overflow-y: auto; margin-bottom: 12px; }
+    .item { background: #16213e; border-radius: 4px; padding: 8px; margin-bottom: 6px; }
+    .item .id { color: #888; font-size: 11px; }
+    .item .title { color: #fff; font-size: 12px; margin: 2px 0; }
+    .item .mp3 { color: #00ff88; font-size: 10px; word-break: break-all; }
+    button {
+      width: 100%; padding: 8px; border: none; border-radius: 4px;
+      background: #00ff88; color: #1a1a2e; font-weight: bold; font-size: 13px;
+      cursor: pointer; margin-bottom: 6px;
+    }
+    button:hover { opacity: 0.9; }
+    button.clear { background: #333; color: #aaa; }
+    #status { color: #aaa; font-size: 11px; text-align: center; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h2>🎵 Douyin Audio</h2>
+  <div id="count">已捕获: 0 条</div>
+  <div id="list"></div>
+  <button id="download">⬇ 下载全部 JSON</button>
+  <button id="copy" style="background:#333;color:#00ff88">📋 复制 JSON</button>
+  <button class="clear" id="clear">🗑 清空数据</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

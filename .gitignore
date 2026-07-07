@@ -1,0 +1,6 @@
+downloads/audio/
+downloads/transcripts/
+downloads/test_*
+logs/
+douyin_users.db
+*.log

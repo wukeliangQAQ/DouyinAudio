@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Douyin Audio Extractor",
+  "version": "1.0",
+  "description": "自动捕获抖音视频的 MP3 音频链接",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.douyin.com/*"],
+  "content_scripts": [{
+    "matches": ["https://www.douyin.com/*"],
+    "js": ["intercept.js"],
+    "run_at": "document_start",
+    "world": "MAIN"
+  }, {
+    "matches": ["https://www.douyin.com/*"],
+    "js": ["bridge.js"],
+    "run_at": "document_idle"
+  }],
+  "action": {
+    "default_title": "Douyin Audio Extractor",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
